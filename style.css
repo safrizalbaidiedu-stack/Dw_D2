@@ -1,0 +1,21 @@
+h2{
+    text-align: center;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color:green;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+    color: black;
+    text-decoration: none;
+    padding: 30px;
+}
+.navbar a:hover{
+    background-color:green;
+}
+.navbar li{
+    float: left;
+}
